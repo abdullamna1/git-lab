@@ -1,1 +1,1 @@
-Hello from both main and feature-notes (Reg ID: 2601740)!
+Hello from main branch!
